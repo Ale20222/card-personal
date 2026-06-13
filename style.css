@@ -1,43 +1,45 @@
-body{
+body {
     display: flex;
     justify-content: center;
     align-items: center;
     min-height: 100vh;
     margin: 0;
     font-family: 'Inter', sans-serif;
+    background-color: #f389c783 !important;
 }
 
-.card{
+
+.card {
     width: 18rem;
     border-radius: 15px;
     overflow: hidden;
     text-align: center;
 }
 
-.card-img-top{
+.card-img-top {
     width: 100%;
     height: 280px;
     object-fit: cover;
 }
 
-.cardProfesional{
+.cardProfesional {
     padding: 20px;
 }
 
-.card-title{
+.card-title {
     font-size: 1.5rem;
     font-weight: bold;
     margin-bottom: 10px;
 }
 
-.card-text{
+.card-text {
     font-size: 1rem;
     margin-bottom: 20px;
     line-height: 1.5;
 }
 
 .LinkedIn,
-.GitHub{
+.GitHub {
     display: inline-block;
     text-decoration: none;
     padding: 10px 15px;
@@ -48,16 +50,16 @@ body{
     transition: 0.3s;
 }
 
-.LinkedIn{
-    background-color: #e752db;
+.LinkedIn {
+    background-color: #ff006abb;
 }
 
-.GitHub{
-    background-color: #8d0e6d;
+.GitHub {
+    background-color: #ff0095;
 }
 
 .LinkedIn:hover,
-.GitHub:hover{
+.GitHub:hover {
     transform: translateY(-2px);
     opacity: 0.9;
 }
